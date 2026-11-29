@@ -107,7 +107,7 @@ export default function ReservacionPage() {
           </Link>
         </div>
 
-        <BottomNav active="reservar" />
+        <BottomNav active="reservacion" />
       </div>
     )
   }
@@ -273,7 +273,7 @@ export default function ReservacionPage() {
         </form>
       </main>
 
-      <BottomNav active="reservar" />
+      <BottomNav active="reservacion" />
     </div>
   )
 }
